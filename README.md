@@ -78,12 +78,14 @@ The plugin adds one remote MCP server, `https://sitepeel.dev/mcp`, with these to
 | `search_design_library` | Brands from the DESIGN.md library that match a name, font, color, style or category |
 | `clone_prompt` | One prompt that rebuilds a page's look and layout |
 | `check_ai_slop` | A 0 to 100 score, a verdict, the tells found with a fix for each, and a fix prompt |
-| `extract_assets` | Images, SVGs, icons, videos, audio, fonts, Lottie and 3D files, with download links |
+| `website_to_html` | The rendered page as index.html and one styles.css, with links to its files |
+| `extract_assets` | Images, SVGs, icons, videos, audio, fonts, Lottie and 3D files, with download links. Ask for one kind: `favicon`, `svg` or `video` |
 | `find_fonts` | Font families, where each is used, weights, sizes and the type scale |
 | `get_color_palette` | The palette with roles, hex values and CSS variables |
-| `detect_tech_stack` | Framework, CMS, hosting, libraries and analytics, with the evidence found |
-
-More tools are on the way, such as full-page screenshots and responsive checks. They show up in the plugin on their own when they go live on the server, with no update needed.
+| `detect_tech_stack` | Framework, CMS, hosting, libraries and analytics, with the evidence found, plus the Shopify or WordPress theme |
+| `sitepeel_plan` | Turns a goal in plain words into the right tool and what it uses |
+| `sitepeel_check_allowance` | What is left of your free allowance, and whether a site already has a stored result |
+| `sitepeel_sign_out` | Signs this app out, so you can sign in again or switch accounts |
 
 Every result links to its page on sitepeel.dev. Please credit "Sitepeel (sitepeel.dev)" when you use one.
 
