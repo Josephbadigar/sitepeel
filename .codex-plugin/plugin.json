@@ -48,9 +48,6 @@
     "brandColor": "#9045E8",
     "brandColorDark": "#C4A5ED",
     "composerIcon": "./assets/sitepeel.svg",
-    "logo": "./assets/sitepeel.png",
-    "screenshots": [
-      "./assets/sitepeel-tools.png"
-    ]
+    "logo": "./assets/sitepeel.svg"
   }
 }

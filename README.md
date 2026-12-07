@@ -1,4 +1,4 @@
-<p align="center"><a href="https://sitepeel.dev"><img src="assets/sitepeel.png" alt="Sitepeel" width="96"></a></p>
+<p align="center"><a href="https://sitepeel.dev"><img src="assets/sitepeel.svg" alt="Sitepeel" width="96"></a></p>
 
 <h1 align="center">Sitepeel for Claude Code, Codex and Cursor</h1>
 
@@ -12,8 +12,6 @@
 </p>
 
 This is the Sitepeel plugin for Claude Code, OpenAI Codex and Cursor. It connects your agent to [Sitepeel's MCP server](https://sitepeel.dev/mcp/), which opens public web pages in a real browser and measures them. Your agent can then save a site's DESIGN.md into your project, rebuild a page's layout, check a landing page for AI slop, pull a logo or icon set, or tell you which fonts, colors and framework a site uses. The plugin also adds five short commands for the common jobs.
-
-![Sitepeel tools: clone prompt, AI slop checker, assets, fonts, colors and tech stack](assets/sitepeel-tools.png)
 
 ## Install in Claude Code
 
