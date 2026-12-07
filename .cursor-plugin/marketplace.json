@@ -1,0 +1,17 @@
+{
+  "name": "sitepeel",
+  "owner": {
+    "name": "Sitepeel",
+    "email": "support@sitepeel.dev"
+  },
+  "metadata": {
+    "description": "Sitepeel tools for Cursor: any website's DESIGN.md, clone prompt, HTML, AI slop check, files, fonts, colors and tech stack."
+  },
+  "plugins": [
+    {
+      "name": "sitepeel",
+      "source": "./",
+      "description": "Any website's DESIGN.md, clone prompt, HTML, AI slop check, files, fonts, colors and tech stack for your agent."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "sitepeel",
+  "displayName": "Sitepeel",
+  "version": "1.1.0",
+  "description": "Give your agent any website's DESIGN.md, a clone prompt, its HTML, an AI slop check, its files, fonts, colors and tech stack. Free with a Sitepeel account: sign in once in the browser, no API key.",
+  "author": {
+    "name": "Sitepeel",
+    "email": "support@sitepeel.dev"
+  },
+  "publisher": "Sitepeel",
+  "homepage": "https://sitepeel.dev/mcp/",
+  "repository": "https://github.com/Josephbadigar/sitepeel",
+  "license": "MIT",
+  "logo": "assets/sitepeel.png",
+  "keywords": [
+    "sitepeel",
+    "design-md",
+    "design-system",
+    "website",
+    "clone",
+    "fonts",
+    "colors",
+    "ai-slop",
+    "assets",
+    "tech-stack",
+    "frontend",
+    "mcp"
+  ],
+  "category": "design",
+  "tags": [
+    "design",
+    "frontend",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

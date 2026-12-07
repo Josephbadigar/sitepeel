@@ -1,8 +1,8 @@
 {
   "name": "sitepeel",
   "displayName": "Sitepeel",
-  "version": "1.0.0",
-  "description": "Give your coding agent any website's DESIGN.md, a clone prompt, an AI slop check, its files, fonts, colors and tech stack, from Sitepeel's free MCP server.",
+  "version": "1.1.0",
+  "description": "Give your coding agent any website's DESIGN.md, a clone prompt, its HTML, an AI slop check, its files, fonts, colors and tech stack, from Sitepeel's MCP server.",
   "author": {
     "name": "Sitepeel",
     "email": "support@sitepeel.dev",
@@ -17,7 +17,6 @@
     "design-system",
     "website",
     "clone",
-    "screenshot",
     "fonts",
     "colors",
     "ai-slop",
