@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sitepeel",
+  "version": "1.1.0",
+  "description": "Give your agent any website's DESIGN.md, a clone prompt, its HTML, an AI slop check, its files, fonts, colors and tech stack, from Sitepeel's hosted MCP server. Sign in with a free Sitepeel account.",
+  "author": {
+    "name": "Sitepeel",
+    "email": "support@sitepeel.dev",
+    "url": "https://sitepeel.dev"
+  },
+  "homepage": "https://sitepeel.dev/mcp/",
+  "repository": "https://github.com/Josephbadigar/sitepeel",
+  "license": "MIT",
+  "keywords": ["design-md", "design system", "website", "clone", "fonts", "colors", "ai slop", "tech stack", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "sitepeel": { "trust": "untrusted" }
+      }
+    }
+  }
+}
