@@ -1,0 +1,10 @@
+{
+  "name": "sitepeel",
+  "version": "1.1.0",
+  "description": "Give your agent any website's DESIGN.md, a clone prompt, its HTML, an AI slop check, its files, fonts, colors and tech stack, from Sitepeel's MCP server. Sign in once with a free Sitepeel account.",
+  "mcpServers": {
+    "sitepeel": {
+      "httpUrl": "https://sitepeel.dev/mcp"
+    }
+  }
+}

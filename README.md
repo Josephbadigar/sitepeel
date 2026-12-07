@@ -126,6 +126,7 @@ The plugin has no code of its own. It holds:
 
 - `.mcp.json` and `mcp.json`, which point your agent at `https://sitepeel.dev/mcp`
 - `plugin.json`, the [Agent Plugins](https://agent-plugins.org) manifest that Hermes Agent and other apps read
+- `gemini-extension.json`, which makes the repo a Gemini CLI extension: `gemini extensions install https://github.com/Josephbadigar/sitepeel`
 - five skills in `skills/`, plain instructions that tell the agent which Sitepeel tool to call
 - the manifests for Claude Code (`.claude-plugin/`, with its icon), Codex (`.codex-plugin/`, `.agents/plugins/`) and Cursor (`.cursor-plugin/`)
 
