@@ -25,7 +25,7 @@
     "frontend",
     "mcp"
   ],
-  "icon": "./assets/sitepeel.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://sitepeel.dev/mcp/",
   "supportUrl": "https://sitepeel.dev/contact/",
   "privacyPolicyUrl": "https://sitepeel.dev/privacy/",

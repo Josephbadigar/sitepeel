@@ -128,7 +128,7 @@ The plugin has no code of its own. It holds:
 
 - `.mcp.json` and `mcp.json`, which point your agent at `https://sitepeel.dev/mcp`
 - five skills in `skills/`, plain instructions that tell the agent which Sitepeel tool to call
-- the manifests for Claude Code (`.claude-plugin/`), Codex (`.codex-plugin/`, `.agents/plugins/`) and Cursor (`.cursor-plugin/`)
+- the manifests for Claude Code (`.claude-plugin/`, with its icon), Codex (`.codex-plugin/`, `.agents/plugins/`) and Cursor (`.cursor-plugin/`)
 
 When your agent calls a tool, it sends the page address you gave to sitepeel.dev, which opens that public page and sends back the result. Your project files are not sent. The skills only write to your project when you ask, for example to save DESIGN.md or download a file. See the [privacy policy](https://sitepeel.dev/privacy/) and [terms](https://sitepeel.dev/terms/).
 
